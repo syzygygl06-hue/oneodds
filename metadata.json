@@ -1,0 +1,6 @@
+{
+  "name": "OneOdds Bot — Asistent Cote & Alerte",
+  "description": "Bot inteligent cu chat și voce pentru monitorizarea cotelor sportive, analiză value bet, alerte în timp real și cod complet Flutter pentru iOS și Android.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
